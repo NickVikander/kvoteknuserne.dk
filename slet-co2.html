@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slet CO₂ selv · Kvoteknuserne</title>
+<meta name="description" content="Kvoteknuserne forklarer EU's kvotesystem og køber og sletter CO₂-kvoter. Ét ton mindre i EU.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Crect x='2' y='2' width='26' height='26' rx='6' fill='%230f2f4f'/%3E%3Cline x1='5' y1='25' x2='25' y2='5' stroke='%23257de0' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="wrap"><a class="brand" href="index.html"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect x="2" y="2" width="26" height="26" rx="6" fill="#0f2f4f"/><text x="15" y="19.5" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="11" fill="#ffffff">CO₂</text><line x1="5" y1="25" x2="25" y2="5" stroke="#257de0" stroke-width="3" stroke-linecap="round"/></svg>Kvoteknuserne</a><nav class="main" aria-label="Hovedmenu"><a href="index.html" class="home">Forside</a><a href="forsta-kvotesystemet.html" class="">Forstå</a><a href="i-praksis.html" class="">I praksis</a><a href="naar-en-kvote-slettes.html" class="">Fordybelse</a><a href="simuler.html" class="">Simulér</a><a href="slet-co2.html" class="on" aria-current="page">Slet CO₂</a></nav></div></header>
+<main><div class="wrap">
+
+<style>
+.draft{display:inline-block;font-size:12px;color:var(--orange);border:1px solid var(--orange);border-radius:10px;padding:1px 8px;margin-left:8px;vertical-align:middle;letter-spacing:0;text-transform:none}
+.steps3{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:24px 0}
+.steps3 div{border:1px solid var(--line);border-radius:16px;padding:22px}
+.steps3 b{display:inline-flex;width:32px;height:32px;border-radius:50%;background:var(--ink);color:#fff;align-items:center;justify-content:center;margin-bottom:10px}
+.steps3 h3{margin:0 0 6px;font-size:18px}
+.steps3 p{margin:0;font-size:16px;color:#3e4c59}
+.buy{border:1px solid var(--tintline);background:var(--tint);border-radius:20px;padding:24px;margin:24px 0}
+.buy .inner{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px}
+.tabs{display:flex;gap:6px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:4px;margin-bottom:20px;max-width:420px}
+.tabs button{flex:1;font:inherit;font-size:15px;font-weight:600;border:0;border-radius:8px;padding:10px 12px;background:transparent;color:var(--muted);cursor:pointer;min-height:44px}
+.tabs button.on{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(15,47,79,.12)}
+.lbl{display:block;font-weight:600;color:var(--ink);margin:0 0 8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.chips button{font:inherit;font-size:15px;border:1.5px solid var(--line);background:#fff;border-radius:22px;padding:8px 16px;cursor:pointer;min-height:44px;color:var(--text)}
+.chips button.on{border-color:var(--blue);color:var(--ink);font-weight:600;background:var(--tint)}
+.kgrow{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-bottom:6px}
+.kgrow input[type=number]{font:inherit;font-size:18px;width:140px;padding:8px 10px;border:1.5px solid #c4ccd6;border-radius:8px}
+.kgrow input[type=range]{flex:1 1 220px;accent-color:var(--blue)}
+.hint{font-size:14px;color:var(--muted);margin:4px 0 0}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;margin-top:20px}
+.sum{border:1px solid var(--line);border-radius:12px;padding:18px 20px;background:var(--panel)}
+.sum table{width:100%;border-collapse:collapse;font-size:15px}
+.sum td{padding:5px 0}
+.sum td:last-child{text-align:right;white-space:nowrap}
+.sum tr.tot td{border-top:1px solid var(--line);padding-top:10px;font-weight:700;color:var(--ink);font-size:18px}
+.sum .ex{font-size:13px;color:var(--muted);margin:10px 0 0}
+.gift{margin-top:16px;font-size:15px}
+.gift input[type=text]{font:inherit;font-size:15px;width:100%;max-width:320px;padding:8px 10px;border:1.5px solid #c4ccd6;border-radius:8px;margin-top:8px}
+.pay{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:20px}
+.pay .btn[aria-disabled=true]{opacity:.55;cursor:not-allowed}
+.closed{font-size:14px;color:var(--orange);margin:10px 0 0}
+.youget{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:20px 0}
+.youget div{border:1px solid var(--line);border-radius:16px;padding:20px}
+.youget h3{margin:0 0 6px;font-size:18px}
+.youget p{margin:0;font-size:16px;color:#3e4c59}
+.say{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:16px 0}
+.say div{border-radius:12px;padding:16px 18px;font-size:16px}
+.say .ok{background:#eef8f2;border:1px solid #cfe9da}
+.say .no{background:#fff4ec;border:1px solid #f6d9c4}
+.say b{display:block;margin-bottom:4px;color:var(--ink)}
+</style>
+
+<p class="eyebrow">Slet CO₂ <span class="draft">Udkast · køb er ikke åbnet</span></p>
+<h1>Slet CO₂ selv</h1>
+<p class="lead">Når du køber en sletning hos os, køber vi EU-kvoter, holder dem og sletter dem, når det giver mest effekt, og senest i 2030. Hver kvote giver ret til at udlede ét ton CO₂, og når den er slettet, kan ingen bruge den.</p>
+<div class="btns"><a class="btn" href="#koeb">Vælg din mængde</a><a class="btn alt" href="#saadan">Sådan virker det</a></div>
+
+<h2 id="saadan">Sådan virker det</h2>
+<p>Der er tre trin fra dit køb til den slettede kvote.</p>
+<div class="steps3">
+<div><b>1</b><h3>Du vælger mængden</h3><p>Du køber i kilo, enten som et engangskøb eller som en månedlig plan.</p></div>
+<div><b>2</b><h3>Vi køber kvoter</h3><p>Vi køber kvoterne på markedet og holder dem på en konto i EU's kvoteregister, hvor de ikke kan bruges til udledning.</p></div>
+<div><b>3</b><h3>Vi sletter dem</h3><p>Vi sletter kvoterne, når det giver mest effekt, og senest den 31. december 2030. Du får et bevis med reference til registret.</p></div>
+</div>
+<p>Kvoter handles kun i hele ton, så vi samler købene. Dit køb registreres i kilo, og hver gang købene tilsammen når et ton, køber vi en kvote mere. Hvorfor vi venter med at slette, kan du læse i <a href="naar-en-kvote-slettes.html">Fordybelse</a>.</p>
+
+<h2 id="koeb">Vælg din indsats</h2>
+<p>Du bestemmer selv, hvor meget CO₂ du vil have slettet, og du kan købe fra 10 kilo.</p>
+<div class="buy" role="region" aria-label="Køb af sletning (mockup)">
+<div class="inner">
+<div class="tabs" role="tablist" aria-label="Type af køb">
+<button role="tab" id="tOnce" class="on" aria-selected="true">Engangskøb</button>
+<button role="tab" id="tMonth" aria-selected="false">Månedlig plan</button>
+</div>
+<span class="lbl" id="qLbl">Hvor meget vil du have slettet?</span>
+<div class="chips" id="chips" role="group" aria-labelledby="qLbl"></div>
+<div class="kgrow">
+<label for="kg" class="hint" style="margin:0">Antal kilo</label>
+<input type="number" id="kg" min="10" step="10">
+<input type="range" id="kgr" min="10" max="10000" step="10" aria-label="Antal kilo">
+</div>
+<p class="hint" id="kgText"></p>
+<div class="grid2">
+<div>
+<span class="lbl">Det får du</span>
+<p style="margin:0 0 8px;font-size:16px" id="getText"></p>
+<p class="hint">Du får et købsbevis med det samme og et sletningsbevis med reference til EU's kvoteregister, når kvoterne er slettet, senest den 31. december 2030.</p>
+<div class="gift"><label><input type="checkbox" id="gift"> Køb som gave, så modtageren får beviset</label>
+<div id="giftBox" style="display:none"><input type="text" placeholder="Modtagerens navn" aria-label="Modtagerens navn"></div></div>
+</div>
+<div class="sum" aria-live="polite">
+<table>
+<tr><td>Kvoter <span id="sumKg"></span></td><td id="pA"></td></tr>
+<tr><td>Drift og handel</td><td id="pB"></td></tr>
+<tr><td>Moms (25 %)</td><td id="pC"></td></tr>
+<tr class="tot"><td id="totLbl">I alt</td><td id="pT"></td></tr>
+</table>
+<p class="ex">Eksempelpriser: kvotepris 650 kr. og drift 65 kr. per ton. Den endelige pris følger markedsprisen på dagen for købet. Et eventuelt overskud går til flere sletninger.</p>
+</div>
+</div>
+<div class="pay">
+<a class="btn" href="#koeb" aria-disabled="true" id="payBtn">Gå til betaling</a>
+<span class="hint" style="margin:0">MobilePay · kort</span>
+</div>
+<p class="closed">Dette er en prøveversion. Køb er ikke åbnet endnu, og der trækkes ingen penge.</p>
+</div>
+</div>
+
+<h2>Dokumentation</h2>
+<p>Du får dokumentation for hvert trin, fra købet til den slettede kvote.</p>
+<div class="youget">
+<div><h3>Købsbevis</h3><p>Med det samme kan du se, hvor mange kilo du har købt, og hvornår.</p></div>
+<div><h3>Sletningsbevis</h3><p>Når kvoterne er slettet, får du et bevis med dato og reference til EU's kvoteregister.</p></div>
+<div><h3>Overblik</h3><p>Med en månedlig plan kan du følge dine samlede kilo og se, hvor meget der er slettet.</p></div>
+</div>
+
+<h2>Hvad du kan sige bagefter</h2>
+<p>Vi sælger sletning af kvoter, ikke et løfte om, at din egen udledning forsvinder.</p>
+<div class="say">
+<div class="ok"><b>Det er retvisende at sige</b>"Jeg har fået slettet 500 kilo CO₂-kvoter i EU's kvotesystem."</div>
+<div class="no"><b>Det kan du ikke sige</b>At du, dit produkt eller din rejse er blevet "klimaneutral" eller "CO₂-neutral".</div>
+</div>
+
+<h2>Hvorfor kvoter giver meget klima for pengene</h2>
+<p>En slettet kvote giver det meste af sin effekt inden for 10–20 år, netop i de år, hvor det betyder mest for klimaet. Det kan du se år for år i <a href="simuler.html">simulatoren</a>, hvor du også kan sammenligne med skovrejsning i Danmark.</p>
+
+<h2>Gennemsigtighed</h2>
+<p>Du skal kunne følge hver kvote, vi køber og sletter. Vi offentliggør løbende, hvor mange kvoter vi har købt, hvor mange vi holder, og hvor mange vi har slettet, med datoer og referencer til EU's kvoteregister. Vores vedtægter, årsrapport og en uafhængig bekræftelse af beholdningen bliver også tilgængelige her.</p>
+
+<h2>Hvorfor du køber en service</h2>
+<p>Du betaler for en konkret ydelse, og hele overskuddet går til flere sletninger. Vi er en socialøkonomisk virksomhed, så der udbetales intet udbytte til ejere. Fordi du køber en service, får du en fast pris per kilo og bevis for, at ydelsen er leveret. Det betyder også, at beløbet ikke kan trækkes fra i skat som en gave.</p>
+
+<h2>For virksomheder</h2>
+<p>Virksomheder kan få slettet kvoter for den del af deres udledning, de endnu ikke kan undgå. De får faktura, beviser og et samlet overblik over deres sletninger, og vi hjælper med, hvordan indsatsen kan omtales korrekt i markedsføringen.</p>
+
+<h2>Ofte stillede spørgsmål</h2>
+<details><summary>Hvorfor kan jeg købe i kilo, når en kvote er et ton?</summary><p>Vi samler købene fra mange kunder. Dit køb registreres i kilo, og hver gang købene tilsammen når et ton, køber vi en kvote mere.</p></details>
+<details><summary>Hvornår bliver min kvote slettet?</summary><p>Når det giver mest effekt, og senest den 31. december 2030. Indtil da ligger kvoten på vores konto i EU's kvoteregister, hvor den ikke kan bruges til udledning.</p></details>
+<details><summary>Kan jeg stoppe en månedlig plan?</summary><p>Ja, du kan stoppe planen fra måned til måned. Det, du allerede har købt, bliver slettet som lovet.</p></details>
+<details><summary>Kan jeg trække det fra i skat?</summary><p>Nej. Du køber en service og giver ikke en gave, så beløbet er ikke fradragsberettiget.</p></details>
+<details><summary>Hvad hvis politikerne ændrer loftet?</summary><p>Effekten af en sletning afhænger også af, hvordan loftet udvikler sig, og derfor følger vi de politiske forhandlinger tæt. Læs mere i <a href="naar-en-kvote-slettes.html">Fordybelse</a>.</p></details>
+<details><summary>Kan jeg ikke bare købe en kvote selv?</summary><p>Det kan man, men det er besværligt. Det kræver en konto i kvoteregistret, og kvoter handles typisk i partier af 1.000 stk. Læs mere i <a href="i-praksis.html">I praksis</a>.</p></details>
+
+<script>
+(function(){
+  const PE = 650, PB = 65, VAT = 0.25;
+  const ONCE = [100, 500, 1000, 5000], MONTH = [50, 100, 250, 500];
+  let mode = "once", kg = 1000;
+  const $ = id => document.getElementById(id);
+  const kr = v => Math.round(v).toLocaleString("da-DK") + " kr.";
+  const kgf = v => v >= 1000 ? (v / 1000).toLocaleString("da-DK", {maximumFractionDigits: 2}) + " ton" : v.toLocaleString("da-DK") + " kg";
+  function chips() {
+    const list = mode === "once" ? ONCE : MONTH;
+    $("chips").innerHTML = list.map(v => `<button type="button" data-v="${v}" class="${v === kg ? "on" : ""}">${kgf(v)}${mode === "month" ? " / md." : ""}</button>`).join("");
+    $("chips").querySelectorAll("button").forEach(b => b.onclick = () => { kg = +b.dataset.v; render(); });
+  }
+  function render() {
+    kg = Math.max(10, Math.min(100000, Math.round(kg / 10) * 10 || 10));
+    chips();
+    if (document.activeElement !== $("kg")) $("kg").value = kg;
+    $("kgr").max = mode === "once" ? 10000 : 2000; $("kgr").value = Math.min(kg, +$("kgr").max);
+    const t = kg / 1000, a = Math.round(t * PE), b = Math.round(t * PB), c = Math.round((a + b) * VAT), tot = a + b + c;
+    $("pA").textContent = kr(a); $("pB").textContent = kr(b); $("pC").textContent = kr(c); $("pT").textContent = kr(tot);
+    $("sumKg").textContent = "(" + kgf(kg) + ")";
+    if (mode === "once") {
+      $("qLbl").textContent = "Hvor meget vil du have slettet?";
+      $("totLbl").textContent = "I alt";
+      $("kgText").textContent = kgf(kg) + " CO₂ svarer til " + (kg / 1000).toLocaleString("da-DK", {maximumFractionDigits: 2}) + (kg === 1000 ? " kvote." : " kvoter.");
+      $("getText").textContent = "Vi sletter kvoter svarende til " + kgf(kg) + " CO₂.";
+    } else {
+      $("qLbl").textContent = "Hvor meget vil du have slettet hver måned?";
+      $("totLbl").textContent = "Per måned";
+      $("kgText").textContent = "Det bliver " + kgf(kg * 12) + " om året.";
+      $("getText").textContent = "Vi sletter kvoter svarende til " + kgf(kg) + " CO₂ hver måned, i alt " + kgf(kg * 12) + " om året. Du kan stoppe planen fra måned til måned.";
+    }
+  }
+  function setMode(m) {
+    mode = m; kg = m === "once" ? 1000 : 100;
+    $("tOnce").classList.toggle("on", m === "once"); $("tMonth").classList.toggle("on", m === "month");
+    $("tOnce").setAttribute("aria-selected", m === "once"); $("tMonth").setAttribute("aria-selected", m === "month");
+    render();
+  }
+  $("tOnce").onclick = () => setMode("once"); $("tMonth").onclick = () => setMode("month");
+  $("kg").oninput = e => { const v = parseFloat(e.target.value); if (isFinite(v) && v >= 10) { kg = v; render(); } };
+  $("kg").onblur = () => render();
+  $("kgr").oninput = e => { kg = +e.target.value; render(); };
+  $("gift").onchange = e => { $("giftBox").style.display = e.target.checked ? "block" : "none"; };
+  $("payBtn").onclick = e => e.preventDefault();
+  render();
+})();
+</script>
+
+</div></main>
+<footer class="site"><div class="wrap">
+<div class="about"><b>Kvoteknuserne</b><p>Et uafhængigt, forskningsbaseret projekt, der forklarer EU's kvotesystem og køber og sletter CO₂-kvoter. Siden er en prototype under udvikling og tager endnu ikke imod betalinger.</p></div>
+<nav class="cols" aria-label="Sidefod"><div class="col"><span>Lær</span><a href="forsta-kvotesystemet.html">Forstå</a><a href="i-praksis.html">I praksis</a><a href="naar-en-kvote-slettes.html">Fordybelse</a></div>
+<div class="col"><span>Mere</span><a href="simuler.html">Simulér</a><a href="slet-co2.html">Slet CO₂ selv</a><a href="index.html#kilder">Kilder</a></div></nav>
+</div></footer>
+</body>
+</html>
