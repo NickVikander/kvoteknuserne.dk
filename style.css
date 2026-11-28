@@ -5,7 +5,7 @@ body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',Helvetica,Arial,san
 header.site{border-bottom:1px solid var(--line)}
 header.site .wrap{display:flex;justify-content:space-between;align-items:center;padding:14px 20px}
 .brand{font-weight:800;font-size:20px;color:var(--text);text-decoration:none}
-nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-size:15px}
+nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-size:15px;white-space:nowrap}
 nav a:hover{color:var(--blue)}
 .wrap{max-width:860px;margin:0 auto;padding:0 20px}
 main{padding:32px 0 48px}
@@ -35,4 +35,4 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px;paddin
 .stat{max-width:400px}
 .figplan{border:2px dashed #c4c4c4;border-radius:12px;padding:14px 18px;color:var(--muted);font-size:15px;max-width:680px;margin:24px 0}
 .figplan strong{color:var(--text)}
-@media (max-width:600px){nav a.home{display:none}nav a{font-size:14px}h1{font-size:28px}h2{font-size:22px}body{font-size:16px}nav a{margin-left:12px}}
+@media (max-width:600px){nav a.home{display:none}nav a{font-size:14px}h1{font-size:28px}h2{font-size:22px}body{font-size:16px}nav a{margin-left:10px;font-size:13px}.brand{font-size:17px}header.site .wrap{padding:12px 14px}}
