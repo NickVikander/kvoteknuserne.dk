@@ -31,6 +31,7 @@ summary{cursor:pointer;font-weight:600}
 .next{margin-top:40px}
 .sources{font-size:14px;color:var(--muted)}
 .sources a{color:var(--muted)}
+sup a{text-decoration:none;font-size:12px;padding:0 1px}
 footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px;padding:20px 0 32px}
 .stat{max-width:400px}
 .figplan{border:2px dashed #c4c4c4;border-radius:12px;padding:14px 18px;color:var(--muted);font-size:15px;max-width:680px;margin:24px 0}
