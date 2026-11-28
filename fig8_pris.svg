@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" role="img" aria-labelledby="f8t f8d" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"><title id="f8t">Kvoteprisen, gennemsnit per år</title><desc id="f8d">Kvoteprisen lå under 30 euro per ton fra 2008 til 2020 og helt nede omkring 5 euro i midten af 2010'erne, da der var et stort overskud af kvoter. Efter reformen i 2018 steg prisen og har siden 2022 ligget mellem omkring 65 og 85 euro.</desc><style>.t{fill:#191919}.s{fill:#666666}.h{font-size:20px;font-weight:700}.b{font-size:15px;font-weight:700}
+.m{font-size:14px}.k{font-size:12.5px}</style><defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#666666"/></marker></defs><rect width="880" height="340" fill="#ffffff"/>
+<text x="20" y="32" class="t h" text-anchor="start">Kvoteprisen siden 2008</text>
+<text x="20" y="54" class="s m" text-anchor="start">Euro per ton, gennemsnit per år</text>
+<line x1="52" y1="284" x2="856" y2="284" stroke="#e2e2e2"/><text x="44" y="288" class="s k" text-anchor="end">0</text>
+<line x1="52" y1="233" x2="856" y2="233" stroke="#e2e2e2"/><text x="44" y="237" class="s k" text-anchor="end">25</text>
+<line x1="52" y1="182" x2="856" y2="182" stroke="#e2e2e2"/><text x="44" y="186" class="s k" text-anchor="end">50</text>
+<line x1="52" y1="131" x2="856" y2="131" stroke="#e2e2e2"/><text x="44" y="135" class="s k" text-anchor="end">75</text>
+<line x1="52" y1="80" x2="856" y2="80" stroke="#e2e2e2"/><text x="44" y="84" class="s k" text-anchor="end">100</text>
+<polyline points="52.0,239.1 99.3,257.3 146.6,254.8 193.9,257.5 241.2,268.9 288.5,274.8 335.8,271.8 383.1,268.3 430.4,273.0 477.6,272.2 524.9,251.6 572.2,233.4 619.5,233.4 666.8,174.7 714.1,119.0 761.4,113.3 808.7,151.0 856.0,133.0" fill="none" stroke="#257de0" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="52" y="302" class="s k" text-anchor="middle">2008</text>
+<text x="193.882" y="302" class="s k" text-anchor="middle">2011</text>
+<text x="335.765" y="302" class="s k" text-anchor="middle">2014</text>
+<text x="477.647" y="302" class="s k" text-anchor="middle">2017</text>
+<text x="619.529" y="302" class="s k" text-anchor="middle">2020</text>
+<text x="761.412" y="302" class="s k" text-anchor="middle">2023</text>
+<text x="856" y="302" class="s k" text-anchor="middle">2025</text>
+<circle cx="288.471" cy="274.82" r="4" fill="#257de0"/><text x="288.471" y="262.82" class="s k" text-anchor="middle">Overskud af kvoter</text>
+<circle cx="524.941" cy="251.564" r="4" fill="#257de0"/><text x="518.941" y="237.564" class="s k" text-anchor="end">Reform</text>
+<circle cx="856" cy="133.04" r="4" fill="#257de0"/><text x="856" y="198.32" class="t b" text-anchor="end">2025: 74 €</text>
+<text x="20" y="330" class="s k" text-anchor="start">UDKAST: tal før 2023 er foreløbige og skal tjekkes mod en officiel serie.</text>
+</svg>

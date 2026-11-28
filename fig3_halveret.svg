@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 190" role="img" aria-labelledby="f3t f3d" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title id="f3t">Udledningen er omtrent halveret siden 2005</title>
+  <desc id="f3d">Udledningen fra de sektorer, EU's kvotesystem dækker, er omtrent halveret siden 2005, mens økonomien er vokset. Kilde: Europa-Kommissionen.</desc>
+  <rect width="400" height="190" rx="12" fill="#f6f6f6" stroke="#e2e2e2"/>
+  <text x="24" y="40" font-size="14" fill="#666666">Udledning i kvotesektorerne siden 2005</text>
+  <text x="24" y="104" font-size="56" font-weight="700" fill="#191919">ca. −50 %</text>
+  <text x="24" y="136" font-size="15" fill="#191919">Omtrent halveret, mens økonomien er vokset.</text>
+  <text x="24" y="168" font-size="12" fill="#666666">Kilde: Europa-Kommissionen</text>
+</svg>

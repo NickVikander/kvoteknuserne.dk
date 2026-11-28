@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 850" role="img" aria-labelledby="f1mt f1md" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title id="f1mt">Cap and trade i ét billede</title>
+  <desc id="f1md">A og B udledte 7 ton CO₂ hver, 14 ton i alt. EU sætter et loft på 10 kvoter, så 4 ton skal skæres væk, som udgangspunkt 2 hos hver. I stedet for at skære 2 ton ned hver, skærer A, som kan gøre det billigt, 4 ton ned og sælger 2 kvoter til B, som ikke skærer ned. Udledningen falder fra 14 til 10 ton.</desc>
+  <style>
+    .t{fill:#191919}.s{fill:#666666}.h{font-size:22px;font-weight:700}.hm{font-size:20px;font-weight:700}
+    .b{font-size:16px;font-weight:700}.m{font-size:14px}.k{font-size:13px}
+    .ta{fill:#d6e6fa;stroke:#257de0;stroke-width:2}.tb{fill:#fde3d5;stroke:#f47230;stroke-width:2}
+    .cuta{fill:#f2f7fd;stroke:#257de0;stroke-width:2;stroke-dasharray:5 4}
+    .cutb{fill:#fef5f0;stroke:#f47230;stroke-width:2;stroke-dasharray:5 4}
+    .sold{fill:#f2f7fd;stroke:#a8c8f0;stroke-width:2}
+    .nc{fill:#ffffff;stroke:#c4c4c4;stroke-width:1.5}
+    .box{fill:#f6f6f6;stroke:#e2e2e2;stroke-width:1}
+  </style>
+  <rect width="400" height="850" fill="#ffffff"/>
+  <text x="20" y="34" class="t hm">Cap and trade:</text>
+  <text x="20" y="60" class="t hm">et fast loft, frihed til at handle</text>
+  <text x="20" y="98" class="t b">1. Loftet</text>
+  <text x="20" y="120" class="s m">A og B udledte 7 ton CO₂ hver, 14 ton i alt.</text>
+  <text x="20" y="140" class="s m">Nu sætter EU et loft: kun 10 kvoter i alt.</text>
+  <text x="20" y="166" class="t k">Virksomhed A: får 5 kvoter</text>
+  <rect x="20" y="174" width="36" height="30" rx="4" class="ta"/><text x="38" y="193.55" class="t" font-size="13" text-anchor="middle">1 t</text>
+  <rect x="61" y="174" width="36" height="30" rx="4" class="ta"/><text x="79" y="193.55" class="t" font-size="13" text-anchor="middle">1 t</text>
+  <rect x="102" y="174" width="36" height="30" rx="4" class="ta"/><text x="120" y="193.55" class="t" font-size="13" text-anchor="middle">1 t</text>
+  <rect x="143" y="174" width="36" height="30" rx="4" class="ta"/><text x="161" y="193.55" class="t" font-size="13" text-anchor="middle">1 t</text>
+  <rect x="184" y="174" width="36" height="30" rx="4" class="ta"/><text x="202" y="193.55" class="t" font-size="13" text-anchor="middle">1 t</text>
+  <rect x="225" y="174" width="36" height="30" rx="4" class="cuta"/><text x="243" y="193.55" class="s" font-size="13" text-anchor="middle">1 t</text>
+  <rect x="266" y="174" width="36" height="30" rx="4" class="cuta"/><text x="284" y="193.55" class="s" font-size="13" text-anchor="middle">1 t</text>
+  <text x="20" y="226" class="t k">Virksomhed B: får 5 kvoter</text>
+  <rect x="20" y="234" width="36" height="30" rx="4" class="tb"/><text x="38" y="253.55" class="t" font-size="13" text-anchor="middle">1 t</text>
+  <rect x="61" y="234" width="36" height="30" rx="4" class="tb"/><text x="79" y="253.55" class="t" font-size="13" text-anchor="middle">1 t</text>
+  <rect x="102" y="234" width="36" height="30" rx="4" class="tb"/><text x="120" y="253.55" class="t" font-size="13" text-anchor="middle">1 t</text>
+  <rect x="143" y="234" width="36" height="30" rx="4" class="tb"/><text x="161" y="253.55" class="t" font-size="13" text-anchor="middle">1 t</text>
+  <rect x="184" y="234" width="36" height="30" rx="4" class="tb"/><text x="202" y="253.55" class="t" font-size="13" text-anchor="middle">1 t</text>
+  <rect x="225" y="234" width="36" height="30" rx="4" class="cutb"/><text x="243" y="253.55" class="s" font-size="13" text-anchor="middle">1 t</text>
+  <rect x="266" y="234" width="36" height="30" rx="4" class="cutb"/><text x="284" y="253.55" class="s" font-size="13" text-anchor="middle">1 t</text>
+  <path d="M306 174 h6 v90 h-6" fill="none" stroke="#191919" stroke-width="1.5"/>
+  <text x="318" y="208" class="t k" font-weight="700">4 ton</text>
+  <text x="318" y="224" class="t k" font-weight="700">skal</text>
+  <text x="318" y="240" class="t k" font-weight="700">skæres væk</text>
+  <text x="20" y="300" class="t b">2. Handlen</text>
+  <text x="20" y="322" class="s m">I stedet for at skære 2 ton ned hver,</text>
+  <text x="20" y="340" class="s m">handler de:</text>
+  <rect x="20" y="354" width="360" height="150" rx="10" class="box"/>
+  <g fill="#b9b9b9"><path d="M330 398 v-22 l12 8 v-8 l12 8 v-8 l12 8 v14 z"/><rect x="333" y="362" width="7" height="16"/></g>
+  <text x="36" y="382" class="t b">Virksomhed A</text>
+  <text x="36" y="402" class="s k">Udledte 7 ton · kan skære billigt ned</text>
+  <rect x="36" y="416" width="50" height="32" rx="4" class="ta"/><text x="61" y="436.55" class="t" font-size="13" text-anchor="middle">1 t</text>
+  <rect x="94" y="416" width="50" height="32" rx="4" class="ta"/><text x="119" y="436.55" class="t" font-size="13" text-anchor="middle">1 t</text>
+  <rect x="152" y="416" width="50" height="32" rx="4" class="ta"/><text x="177" y="436.55" class="t" font-size="13" text-anchor="middle">1 t</text>
+  <rect x="210" y="416" width="50" height="32" rx="4" class="sold"/><text x="235" y="436.55" class="s" font-size="13" text-anchor="middle">→ B</text>
+  <rect x="268" y="416" width="50" height="32" rx="4" class="sold"/><text x="293" y="436.55" class="s" font-size="13" text-anchor="middle">→ B</text>
+  <text x="36" y="472" class="t m">Skærer 4 ton ned og udleder nu 3 ton.</text>
+  <text x="36" y="492" class="s k">Sælger de 2 kvoter, den ikke bruger, til B.</text>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#257de0"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#666666"/></marker>
+  </defs>
+  <line x1="120" y1="512" x2="120" y2="560" stroke="#257de0" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="132" y="541" class="t k">2 kvoter</text>
+  <line x1="250" y1="560" x2="250" y2="512" stroke="#666666" stroke-width="2" marker-end="url(#ag)"/>
+  <text x="262" y="541" class="s k">betaling</text>
+  <rect x="20" y="570" width="360" height="150" rx="10" class="box"/>
+  <g fill="#b9b9b9"><path d="M330 614 v-22 l12 8 v-8 l12 8 v-8 l12 8 v14 z"/><rect x="333" y="578" width="7" height="16"/></g>
+  <text x="36" y="598" class="t b">Virksomhed B</text>
+  <text x="36" y="618" class="s k">Udledte 7 ton · dyrt at skære ned</text>
+  <rect x="36" y="632" width="40" height="32" rx="4" class="tb"/><text x="56" y="652.55" class="t" font-size="13" text-anchor="middle">1 t</text>
+  <rect x="82" y="632" width="40" height="32" rx="4" class="tb"/><text x="102" y="652.55" class="t" font-size="13" text-anchor="middle">1 t</text>
+  <rect x="128" y="632" width="40" height="32" rx="4" class="tb"/><text x="148" y="652.55" class="t" font-size="13" text-anchor="middle">1 t</text>
+  <rect x="174" y="632" width="40" height="32" rx="4" class="tb"/><text x="194" y="652.55" class="t" font-size="13" text-anchor="middle">1 t</text>
+  <rect x="220" y="632" width="40" height="32" rx="4" class="tb"/><text x="240" y="652.55" class="t" font-size="13" text-anchor="middle">1 t</text>
+  <rect x="266" y="632" width="40" height="32" rx="4" class="ta"/><text x="286" y="652.55" class="t" font-size="13" text-anchor="middle">1 t</text>
+  <rect x="312" y="632" width="40" height="32" rx="4" class="ta"/><text x="332" y="652.55" class="t" font-size="13" text-anchor="middle">1 t</text>
+  <text x="36" y="688" class="t m">Skærer intet ned og udleder stadig 7 ton.</text>
+  <text x="36" y="708" class="s k">Køber 2 kvoter: billigere end at skære ned.</text>
+  <text x="20" y="760" class="t b">3. Resultatet</text>
+  <text x="20" y="784" class="t m">Fra 14 til 10 ton: 4 ton mindre CO₂, og</text>
+  <text x="20" y="804" class="t m">nedskæringen sker dér, hvor den er billigst.</text>
+  <text x="20" y="830" class="s m">Hvert år sænkes loftet igen.</text>
+</svg>

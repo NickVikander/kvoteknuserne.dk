@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-labelledby="f4t f4d" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"><title id="f4t">Hvor stor en del af EU's udledning er under et loft?</title><desc id="f4d">I dag dækker kvotesystemet omkring 37 % af EU's udledning. Når ETS2 for bygninger og vejtransport starter i 2028, kommer omkring 75 % under et loft. Resten, fx landbruget, ligger uden for.</desc><style>.t{fill:#191919}.s{fill:#666666}.h{font-size:20px;font-weight:700}.b{font-size:15px;font-weight:700}
+.m{font-size:14px}.k{font-size:12.5px}</style><defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#666666"/></marker></defs><rect width="400" height="300" fill="#ffffff"/>
+<text x="20" y="32" class="t h" text-anchor="start">Hvor meget er under et loft?</text>
+<text x="20" y="68" class="t b" text-anchor="start">I dag</text>
+<rect x="20" y="78" width="131.2" height="34" rx="4" fill="#257de0"/>
+<rect x="153.2" y="78" width="226.8" height="34" rx="4" fill="#d9d9d9"/>
+<text x="30" y="100" class="m" fill="#ffffff" font-weight="700" text-anchor="start">ca. 37 %</text>
+<text x="20" y="154" class="t b" text-anchor="start">Fra 2028</text>
+<rect x="20" y="164" width="131.2" height="34" rx="4" fill="#257de0"/>
+<rect x="153.2" y="164" width="134.8" height="34" rx="4" fill="#a8c8f0"/>
+<rect x="290" y="164" width="90" height="34" rx="4" fill="#d9d9d9"/>
+<text x="30" y="186" class="m" fill="#ffffff" font-weight="700" text-anchor="start">ca. 75 %</text>
+<rect x="20" y="239" width="12" height="12" rx="2" fill="#257de0"/><text x="38" y="250" class="s k" text-anchor="start">Kvotesystemet</text>
+<rect x="145.8" y="239" width="12" height="12" rx="2" fill="#a8c8f0"/><text x="163.8" y="250" class="s k" text-anchor="start">ETS2</text>
+<rect x="212.20000000000002" y="239" width="12" height="12" rx="2" fill="#d9d9d9"/><text x="230.2" y="250" class="s k" text-anchor="start">Uden for</text>
+<text x="20" y="292" class="s k" text-anchor="start">Kilde: Europa-Kommissionen, markedsrapporten for 2025.</text>
+</svg>

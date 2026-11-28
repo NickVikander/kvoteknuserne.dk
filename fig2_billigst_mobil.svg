@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 900" role="img" aria-labelledby="f2mt f2md" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title id="f2mt">Hvorfor handel gør klimaindsatsen billigere</title>
+  <desc id="f2md">To virksomheder skal tilsammen skære 4 ton ned. For A koster det 100, 200, 300 og 400 kr. at skære 1., 2., 3. og 4. ton ned; for B 500, 700, 900 og 1.100 kr. Uden handel skærer hver sine 2 billigste ton ned for i alt 1.500 kr. Med handel skærer A alle 4 ton ned for 1.000 kr. og sælger 2 kvoter til B for 450 kr. stykket. Samme klimaeffekt, 500 kr. billigere, og begge vinder.</desc>
+  <style>
+    .t{fill:#191919}.s{fill:#666666}.h{font-size:22px;font-weight:700}.hm{font-size:20px;font-weight:700}
+    .b{font-size:16px;font-weight:700}.m{font-size:14px}.k{font-size:13px}
+    .ta{fill:#d6e6fa;stroke:#257de0;stroke-width:2}.tb{fill:#fde3d5;stroke:#f47230;stroke-width:2}
+    .cuta{fill:#f2f7fd;stroke:#257de0;stroke-width:2;stroke-dasharray:5 4}
+    .cutb{fill:#fef5f0;stroke:#f47230;stroke-width:2;stroke-dasharray:5 4}
+    .sold{fill:#f2f7fd;stroke:#a8c8f0;stroke-width:2}
+    .nc{fill:#ffffff;stroke:#c4c4c4;stroke-width:1.5}
+    .box{fill:#f6f6f6;stroke:#e2e2e2;stroke-width:1}
+  </style>
+  <rect width="400" height="900" fill="#ffffff"/>
+  <text x="20" y="34" class="t hm">Hvorfor handel gør</text>
+  <text x="20" y="60" class="t hm">klimaindsatsen billigere</text>
+  <text x="20" y="90" class="s m">Eksempel: To virksomheder skal tilsammen</text>
+  <text x="20" y="110" class="s m">udlede 4 ton mindre. Hver blok er ét ton CO₂</text>
+  <text x="20" y="130" class="s m">og viser, hvad det koster at skære det ned.</text>
+  <rect x="20" y="142" width="26" height="18" rx="3" class="ta"/><text x="54" y="156" class="t k">✓ skæres ned</text>
+  <rect x="170" y="142" width="26" height="18" rx="3" class="nc"/><text x="204" y="156" class="t k">skæres ikke ned</text>
+  <text x="20" y="186" class="s k">Hvert ekstra ton koster mere end det forrige.</text>
+  <rect x="20" y="200" width="360" height="262" rx="10" class="box"/>
+  <text x="36" y="228" class="t b">Uden handel</text>
+  <text x="36" y="248" class="s k">Hver skærer sine 2 billigste ton ned</text>
+  <text x="36" y="280" class="t m">Virksomhed A</text>
+  <rect x="36" y="290" width="76" height="40" rx="4" class="ta"/><text x="74" y="314.55" class="t" font-size="13" text-anchor="middle">✓ 100 kr.</text>
+  <rect x="118" y="290" width="76" height="40" rx="4" class="ta"/><text x="156" y="314.55" class="t" font-size="13" text-anchor="middle">✓ 200 kr.</text>
+  <rect x="200" y="290" width="76" height="40" rx="4" class="nc"/><text x="238" y="314.55" class="s" font-size="13" text-anchor="middle">300 kr.</text>
+  <rect x="282" y="290" width="76" height="40" rx="4" class="nc"/><text x="320" y="314.55" class="s" font-size="13" text-anchor="middle">400 kr.</text>
+  <text x="36" y="352" class="t m">Virksomhed B</text>
+  <rect x="36" y="362" width="76" height="40" rx="4" class="tb"/><text x="74" y="386.55" class="t" font-size="13" text-anchor="middle">✓ 500 kr.</text>
+  <rect x="118" y="362" width="76" height="40" rx="4" class="tb"/><text x="156" y="386.55" class="t" font-size="13" text-anchor="middle">✓ 700 kr.</text>
+  <rect x="200" y="362" width="76" height="40" rx="4" class="nc"/><text x="238" y="386.55" class="s" font-size="13" text-anchor="middle">900 kr.</text>
+  <rect x="282" y="362" width="76" height="40" rx="4" class="nc"/><text x="320" y="386.55" class="s" font-size="13" text-anchor="middle">1.100 kr.</text>
+  <text x="36" y="424" class="s k">Samlet pris for nedskæringerne</text>
+  <rect x="36" y="432" width="200" height="18" rx="4" fill="#9c9c9c"/>
+  <text x="246" y="446" class="t b">1.500 kr.</text>
+  <rect x="20" y="478" width="360" height="262" rx="10" class="box"/>
+  <text x="36" y="506" class="t b">Med handel</text>
+  <text x="36" y="526" class="s k">A skærer alle 4 ton ned og sælger 2 kvoter til B</text>
+  <text x="36" y="558" class="t m">Virksomhed A</text>
+  <rect x="36" y="568" width="76" height="40" rx="4" class="ta"/><text x="74" y="592.55" class="t" font-size="13" text-anchor="middle">✓ 100 kr.</text>
+  <rect x="118" y="568" width="76" height="40" rx="4" class="ta"/><text x="156" y="592.55" class="t" font-size="13" text-anchor="middle">✓ 200 kr.</text>
+  <rect x="200" y="568" width="76" height="40" rx="4" class="ta"/><text x="238" y="592.55" class="t" font-size="13" text-anchor="middle">✓ 300 kr.</text>
+  <rect x="282" y="568" width="76" height="40" rx="4" class="ta"/><text x="320" y="592.55" class="t" font-size="13" text-anchor="middle">✓ 400 kr.</text>
+  <text x="36" y="630" class="t m">Virksomhed B <tspan class="s" font-size="13">· køber 2 kvoter à 450 kr.</tspan></text>
+  <rect x="36" y="640" width="76" height="40" rx="4" class="nc"/><text x="74" y="664.55" class="s" font-size="13" text-anchor="middle">500 kr.</text>
+  <rect x="118" y="640" width="76" height="40" rx="4" class="nc"/><text x="156" y="664.55" class="s" font-size="13" text-anchor="middle">700 kr.</text>
+  <rect x="200" y="640" width="76" height="40" rx="4" class="nc"/><text x="238" y="664.55" class="s" font-size="13" text-anchor="middle">900 kr.</text>
+  <rect x="282" y="640" width="76" height="40" rx="4" class="nc"/><text x="320" y="664.55" class="s" font-size="13" text-anchor="middle">1.100 kr.</text>
+  <text x="36" y="702" class="s k">Samlet pris for nedskæringerne</text>
+  <rect x="36" y="710" width="133" height="18" rx="4" fill="#9c9c9c"/>
+  <text x="179" y="724" class="t b">1.000 kr.</text>
+  <text x="20" y="776" class="t b">Samme klimaeffekt: 4 ton mindre CO₂.</text>
+  <text x="20" y="798" class="t b">Men 500 kr. billigere.</text>
+  <text x="20" y="828" class="t m">Begge vinder: A får 900 kr. for 2 kvoter</text>
+  <text x="20" y="848" class="t m">og bruger 700 kr. på at skære ned (+200 kr.).</text>
+  <text x="20" y="868" class="t m">B betaler 900 kr. i stedet for at skære ned</text>
+  <text x="20" y="888" class="t m">for 1.200 kr. (+300 kr.).</text>
+</svg>

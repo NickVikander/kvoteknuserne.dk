@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" role="img" aria-labelledby="f5t f5d" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"><title id="f5t">En kvotes rejse</title><desc id="f5d">En kvote udstedes under loftet. Den sælges på auktion eller gives gratis, kan handles mellem virksomheder og afleveres til sidst for et ton udledt CO₂. Den anden udgang er, at kvoten slettes frivilligt. Så kan den aldrig bruges, og det ton CO₂ bliver aldrig udledt.</desc><style>.t{fill:#191919}.s{fill:#666666}.h{font-size:20px;font-weight:700}.b{font-size:15px;font-weight:700}
+.m{font-size:14px}.k{font-size:12.5px}</style><defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#666666"/></marker></defs><rect width="880" height="300" fill="#ffffff"/>
+<text x="20" y="32" class="t h" text-anchor="start">En kvotes rejse</text>
+<rect x="20" y="70" width="172" height="74" rx="10" fill="#f2f7fd" stroke="#257de0" stroke-width="2"/><text x="106" y="104" class="t b" text-anchor="middle">Udstedes</text>
+<text x="106" y="124" class="s k" text-anchor="middle">under loftet</text>
+<line x1="196" y1="107" x2="222" y2="107" stroke="#666666" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="228" y="70" width="172" height="74" rx="10" fill="#f2f7fd" stroke="#257de0" stroke-width="2"/><text x="314" y="104" class="t b" text-anchor="middle">Auktion</text>
+<text x="314" y="124" class="s k" text-anchor="middle">eller gratis</text>
+<line x1="404" y1="107" x2="430" y2="107" stroke="#666666" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="436" y="70" width="172" height="74" rx="10" fill="#f2f7fd" stroke="#257de0" stroke-width="2"/><text x="522" y="104" class="t b" text-anchor="middle">Handles</text>
+<text x="522" y="124" class="s k" text-anchor="middle">mellem virksomheder</text>
+<line x1="612" y1="107" x2="638" y2="107" stroke="#666666" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="644" y="70" width="172" height="74" rx="10" fill="#f2f7fd" stroke="#257de0" stroke-width="2"/><text x="730" y="104" class="t b" text-anchor="middle">Afleveres</text>
+<text x="730" y="124" class="s k" text-anchor="middle">for 1 ton udledt CO₂</text>
+<path d="M522.0 146 V198" stroke="#666666" stroke-width="2" fill="none" marker-end="url(#ah)"/>
+<rect x="396" y="204" width="252" height="74" rx="10" fill="#ffffff" stroke="#257de0" stroke-width="2" stroke-dasharray="6 4"/><text x="522" y="238" class="t b" text-anchor="middle">Slettes frivilligt</text>
+<text x="522" y="258" class="s k" text-anchor="middle">ét ton CO₂, der aldrig udledes</text>
+<text x="20" y="230" class="s m" text-anchor="start">Den sædvanlige vej går mod højre.</text>
+<text x="20" y="250" class="t m" text-anchor="start">Kvoteknuserne tager den anden udgang.</text>
+</svg>
