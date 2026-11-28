@@ -36,4 +36,4 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px;paddin
 .stat{max-width:400px}
 .figplan{border:2px dashed #c4c4c4;border-radius:12px;padding:14px 18px;color:var(--muted);font-size:15px;max-width:680px;margin:24px 0}
 .figplan strong{color:var(--text)}
-@media (max-width:600px){nav a.home{display:none}nav a{font-size:14px}h1{font-size:28px}h2{font-size:22px}body{font-size:16px}nav a{margin-left:10px;font-size:13px}.brand{font-size:17px}header.site .wrap{padding:12px 14px}}
+@media (max-width:600px){nav a.home{display:none}nav a{font-size:14px}h1{font-size:28px}h2{font-size:22px}body{font-size:16px}nav a{margin-left:0;font-size:14px}.brand{font-size:18px}header.site .wrap{padding:10px 14px;flex-wrap:wrap}nav{width:100%;display:flex;gap:16px;margin-top:4px}}
