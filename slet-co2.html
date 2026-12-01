@@ -194,6 +194,8 @@
   $("kgr").oninput = e => { kg = +e.target.value; render(); };
   $("gift").onchange = e => { $("giftBox").style.display = e.target.checked ? "block" : "none"; };
   $("payBtn").onclick = e => e.preventDefault();
+  const q = parseFloat(new URLSearchParams(location.search).get("kg"));
+  if (isFinite(q) && q >= 10) kg = q;
   render();
 })();
 </script>

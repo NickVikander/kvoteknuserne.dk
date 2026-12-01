@@ -71,6 +71,56 @@
 <p>De næste 10–20 år er afgørende for klimaet. Den menneskeskabte opvarmning var 1,37 grader i 2025 og ventes at passere 1,5 grader inden for få år.<sup><a href="#k3">3</a></sup> Jo mere CO₂ der udledes i de kommende år, jo sværere bliver det at holde opvarmningen under 1,5 eller 2 grader.</p>
 <p>Det ene udelukker ikke det andet, og genoprettede vådområder kan også virke hurtigt på klimaet. Men ønsker du en effekt, der kommer hurtigt, er kvoter et stærkt valg. <a href="simuler.html"><strong>Se tallene i simulatoren →</strong></a></p>
 
+<h2>Hvor meget kan du få slettet?</h2>
+<p>Vælg et antal kvoter eller et beløb, og se hvor meget CO₂ der bliver slettet.</p>
+<div class="calc" role="region" aria-label="Beregner">
+<div class="ctabs" role="tablist" aria-label="Beregn ud fra">
+<button type="button" role="tab" id="cN" aria-selected="false">Antal kvoter</button>
+<button type="button" role="tab" id="cK" class="on" aria-selected="true">Beløb i kroner</button>
+</div>
+<div class="cchips" id="cChips" role="group" aria-label="Hurtige valg"></div>
+<div class="cin"><label for="cVal" id="cValLbl">Beløb (kr.)</label><input type="number" id="cVal" min="0" step="any" inputmode="decimal"></div>
+<div class="cout" aria-live="polite">
+<p class="big"><span id="cKg"></span> CO₂ slettet</p>
+<p class="sub" id="cSub"></p>
+<p class="when">Med vores bedste skøn kommer omkring halvdelen af effekten som lavere udledning i EU inden for 10 år, og resten inden for 20 år. Se hvorfor i <a href="simuler.html">simulatoren</a>.</p>
+</div>
+<div class="cfoot"><a class="btn" id="cGo" href="slet-co2.html#koeb">Slet CO₂ selv →</a><span class="cnote">Eksempelpris: ca. 894 kr. per ton inkl. drift og moms. Den endelige pris følger markedsprisen.</span></div>
+</div>
+<script>
+(function(){
+  var PER_T = (650 + 65) * 1.25;
+  var mode = "kr", val = 1000;
+  var $ = function(id){ return document.getElementById(id); };
+  var nf = function(v, d){ return v.toLocaleString("da-DK", {minimumFractionDigits: d||0, maximumFractionDigits: d||0}); };
+  var CH = {kr: [100, 500, 1000, 5000], n: [1, 5, 10]};
+  function kgOf(){ return mode === "kr" ? val / PER_T * 1000 : val * 1000; }
+  function render(){
+    $("cChips").innerHTML = CH[mode].map(function(v){
+      return '<button type="button" data-v="' + v + '" class="' + (v === val ? "on" : "") + '">' + (mode === "kr" ? nf(v) + " kr." : v + (v === 1 ? " kvote" : " kvoter")) + '</button>';
+    }).join("");
+    $("cChips").querySelectorAll("button").forEach(function(b){ b.onclick = function(){ val = +b.dataset.v; render(); }; });
+    $("cValLbl").textContent = mode === "kr" ? "Beløb (kr.)" : "Antal kvoter";
+    $("cVal").step = mode === "kr" ? "50" : "0.1";
+    if (document.activeElement !== $("cVal")) $("cVal").value = val;
+    var kg = Math.round(kgOf() / 10) * 10;
+    $("cKg").textContent = kg >= 1000 ? nf(kg / 1000, kg % 1000 ? 2 : 0).replace(/,?0+$/, "") + " ton" : nf(kg) + " kg";
+    var kv = kg / 1000;
+    $("cSub").textContent = mode === "kr"
+      ? "Det svarer til " + nf(kv, kv < 10 ? 2 : 1).replace(/,?0+$/, "") + (kv === 1 ? " kvote" : " kvoter") + "."
+      : "Det koster ca. " + nf(Math.round(val * PER_T / 10) * 10) + " kr. inkl. drift og moms.";
+    $("cGo").href = "slet-co2.html?kg=" + Math.max(10, kg) + "#koeb";
+    $("cN").classList.toggle("on", mode === "n"); $("cK").classList.toggle("on", mode === "kr");
+    $("cN").setAttribute("aria-selected", mode === "n"); $("cK").setAttribute("aria-selected", mode === "kr");
+  }
+  $("cN").onclick = function(){ mode = "n"; val = 1; render(); };
+  $("cK").onclick = function(){ mode = "kr"; val = 1000; render(); };
+  $("cVal").oninput = function(e){ var v = parseFloat(String(e.target.value).replace(",", ".")); if (isFinite(v) && v >= 0) { val = Math.min(v, 1e7); render(); } };
+  $("cVal").onblur = render;
+  render();
+})();
+</script>
+
 <h2>Tre veje videre</h2>
 <p>Du kan lære, hvordan kvotesystemet virker, se effekten af en slettet kvote år for år, eller selv få slettet CO₂.</p>
 <div class="cards">
