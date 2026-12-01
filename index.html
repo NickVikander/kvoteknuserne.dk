@@ -12,7 +12,7 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="site"><div class="wrap"><a class="brand" href="index.html"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect x="2" y="2" width="26" height="26" rx="6" fill="#0f2f4f"/><text x="15" y="19.5" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="11" fill="#ffffff">CO₂</text><line x1="5" y1="25" x2="25" y2="5" stroke="#257de0" stroke-width="3" stroke-linecap="round"/></svg>Kvoteknuserne</a><nav class="main" aria-label="Hovedmenu"><a href="index.html" class="home on" aria-current="page">Forside</a><a href="laer.html" class="">Lær</a><a href="simuler.html" class="">Simulér</a><a href="slet-co2.html" class="">Slet CO₂</a></nav></div></header>
+<header class="site"><div class="wrap"><a class="brand" href="index.html"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect x="2" y="2" width="26" height="26" rx="6" fill="#0f2f4f"/><text x="15" y="19.5" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="11" fill="#ffffff">CO₂</text><line x1="5" y1="25" x2="25" y2="5" stroke="#257de0" stroke-width="3" stroke-linecap="round"/></svg>Kvoteknuserne</a><nav class="main" aria-label="Hovedmenu"><a href="index.html" class="home on" aria-current="page">Forside</a><a href="laer.html" class="">Lær</a><a href="simuler.html" class="">Simulér</a><a href="slet-co2.html" class="">Slet CO₂</a><a href="aktuelt.html" class="">Aktuelt</a></nav></div></header>
 
 <section class="hero"><div class="wrap wide">
 <div class="txt">
@@ -129,6 +129,26 @@
   <a class="card hl" href="slet-co2.html"><span class="num"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="none" stroke="#257de0" stroke-width="2"/><line x1="5" y1="15" x2="15" y2="5" stroke="#257de0" stroke-width="2" stroke-linecap="round"/></svg></span><h3>Slet CO₂</h3><p>Køb en sletning i kilo, som engangskøb eller månedlig plan.</p></a>
 </div>
 
+<section id="aktuelt-box" hidden>
+<h2>Aktuelt</h2>
+<ul class="newsmini" id="newsmini"></ul>
+<p><a href="aktuelt.html"><strong>Se alle nyheder →</strong></a></p>
+</section>
+<script>
+(function(){
+  var esc = function(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); };
+  fetch("news.json", {cache: "no-cache"}).then(function(r){ return r.json(); }).then(function(items){
+    items = items.filter(function(n){ return n.vis; }).slice(0, 3);
+    if (!items.length) return;
+    document.getElementById("newsmini").innerHTML = items.map(function(n){
+      var p = n.date.split("-"), d = new Date(+p[0], +p[1]-1, +p[2]).toLocaleDateString("da-DK", {day:"numeric", month:"short"});
+      return '<li><span>' + d + ' · ' + esc(n.source) + '</span><a href="' + esc(n.url) + '" target="_blank" rel="noopener">' + esc(n.title) + ' ↗</a></li>';
+    }).join("");
+    document.getElementById("aktuelt-box").hidden = false;
+  }).catch(function(){});
+})();
+</script>
+
 <h2 id="kilder">Kilder</h2>
 <ol class="sources">
   <li id="k1">Klimaskovfonden: ca. 40.000 ton CO₂ på 116 hektar (ca. 345 t/ha) over de 60–100 år, det tager skoven at nå sit naturlige kulstoflager, gengivet i <a href="https://www.kk.dk/sites/default/files/agenda/139e9f1d-3838-485e-b1d8-e17c7ddb4bc6/b1b97f33-ad62-43bd-887f-2d0081f18cc1-bilag-2.pdf">Københavns Kommune, bilag om partnerskab med Klimaskovfonden</a>. Fondens forventede årlige optag i ny skov i <a href="https://www.ft.dk/samling/20231/almdel/KEF/bilag/127/2798573.pdf">drikkevandsområder (Folketinget, KEF alm. del bilag 127)</a> svarer til omkring halvdelen af kulstoflageret efter godt 20 år (vores beregning). Se også Per Gundersen i <a href="https://www.altinget.dk/miljoe/artikel/professor-uroert-skov-er-en-minimal-gevinst-for-klimaet">Altinget</a>.</li>
@@ -141,7 +161,7 @@
 <footer class="site"><div class="wrap">
 <div class="about"><b>Kvoteknuserne</b><p>Et uafhængigt, forskningsbaseret projekt, der forklarer EU's kvotesystem og køber og sletter CO₂-kvoter. Siden er en prototype under udvikling og tager endnu ikke imod betalinger.</p></div>
 <nav class="cols" aria-label="Sidefod"><div class="col"><span>Lær</span><a href="laer.html">Oversigt</a><a href="forsta-kvotesystemet.html">Forstå</a><a href="i-praksis.html">I praksis</a><a href="naar-en-kvote-slettes.html">Fordybelse</a></div>
-<div class="col"><span>Mere</span><a href="simuler.html">Simulér</a><a href="slet-co2.html">Slet CO₂</a><a href="index.html#kilder">Kilder</a></div></nav>
+<div class="col"><span>Mere</span><a href="simuler.html">Simulér</a><a href="slet-co2.html">Slet CO₂</a><a href="aktuelt.html">Aktuelt</a><a href="index.html#kilder">Kilder</a></div></nav>
 </div></footer>
 </body>
 </html>
